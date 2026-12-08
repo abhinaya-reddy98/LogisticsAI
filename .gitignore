@@ -1,0 +1,24 @@
+# Environment files (API keys and passwords)
+backend/.env
+frontend/.env
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Logs
+logs/
+*.log
+
+# Process files
+.pids/
+
+# Mac
+.DS_Store
